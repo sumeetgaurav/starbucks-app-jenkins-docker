@@ -12,9 +12,16 @@ import { Navigation } from 'swiper';
 
 
 const Home = () => {
+  const todayDate = new Date().toLocaleDateString('en-IN', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  })
+
   return (
     <>
       <div className="bg-[#1e3932] w-100 sm:mt-0 sm:top-[220px] sm:mb-56 md:mt-1 md:top-[220px] md:mb-56 lg:top-[84px] relative lg:mb-20 md:pl-24 p-7 md:pr-28 flex flex-col items-center justify-between  sm:flex-row lg:flex-row ">
+        <span className="text-white text-xs opacity-80 absolute top-2 right-3">{todayDate}</span>
         <div>
           <span className="text-white md:text-2xl sm:text-base sm:font-s_bold md:font-Light text-center">Docker Final Project! Sumeet Gaurav</span>
         </div>
