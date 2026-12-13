@@ -113,6 +113,10 @@ ssh -i "your-key.pem" ec2-user@<EC2-PUBLIC-IP>
 ```bash
 sudo yum update -y
 sudo yum install git -y
+
+# Required by Node.js on Amazon Linux (especially Graviton/ARM instances) —
+# without it Node fails with "error while loading shared libraries: libatomic.so.1"
+sudo yum install libatomic -y
 ```
 
 ### Step 4: Install Docker
